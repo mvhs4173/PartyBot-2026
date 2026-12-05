@@ -5,6 +5,7 @@ import frc.robot.Constants.ManipulatorConstants;
 import frc.robot.Constants.OperatorConstants;
 import frc.robot.commands.ArcadeDrive;
 import frc.robot.commands.Drive;
+import frc.robot.subsystems.Leds;
 import frc.robot.subsystems.SwerveBase;
 
 import com.ctre.phoenix.motorcontrol.ControlMode;
@@ -18,6 +19,7 @@ import edu.wpi.first.wpilibj.GenericHID.RumbleType;
 public class RobotContainer {
   private final SwerveBase m_swerveBase = new SwerveBase();
   private final TalonSRX candyVomiter = new TalonSRX(ManipulatorConstants.vomiterID);
+  private Leds m_Leds = new Leds();
 
   private boolean useXbox;
   private final Joystick joystick = new Joystick(0);
